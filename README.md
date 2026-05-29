@@ -29,6 +29,7 @@ The repository contains useful information for everyone who is looking for a tec
 - [New Grad Applications](https://github.com/SimplifyJobs/New-Grad-Positions) - A curated list of new grad roles (by SimplifyJobs).
 - [Relevant levels.fyi internships list](https://www.levels.fyi/internships/) - A collection of intern roles with salaries.
 - [EU Internships 2024](https://github.com/LorenzoLaCorte/european-tech-internships-2024) - A collection of tech internships around Europe.
+- [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) - Daily-updated Canadian student internship, co-op, new-grad, junior, and entry-level jobs across tech, engineering, business, finance, sciences, arts, and other fields.
 
 
 ## How to write CV
