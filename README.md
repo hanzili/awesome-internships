@@ -55,6 +55,7 @@ The repository contains useful information for everyone who is looking for a tec
 
 - [CV Compiler](https://cvcompiler.com) - They synergized NLP technology and human insight to provide you with the best tech resume enhancement service available.
 - [Resume Worded](https://resumeworded.com) - An online resume grader that instantly scores your resume and gives you detailed feedback on how to get more opportunities.
+- [ResumeAI](https://withresumeai.com/) - Free ATS resume checker (3/day anonymous, 10/day free account) plus [State of ATS 2026](https://github.com/Kayvan-Zahiri/state-of-ats-2026) (738 employers, Workday 37.9%).
 - [VMock](https://www.vmock.com) - It delivers personalized career guidance to job seekers across the world.
 - [Grammarly](https://grammarly.com/) - Find grammatical errors in your CV.
 
